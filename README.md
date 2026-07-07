@@ -4,7 +4,7 @@ A full-stack web application for discovering, managing, and registering for camp
 
 ---
 
-## ✨ Features
+##  Features
 
 - **User Authentication** — Secure sign-up and login with JWT-based session management
 - **Event Discovery** — Browse and search all campus events in one place
@@ -15,7 +15,7 @@ A full-stack web application for discovering, managing, and registering for camp
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -27,7 +27,7 @@ A full-stack web application for discovering, managing, and registering for camp
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Evesdrop-Campus-Event-Manager/
@@ -47,7 +47,7 @@ Evesdrop-Campus-Event-Manager/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -106,7 +106,7 @@ The app will be available at `http://localhost:3000`.
 
 ---
 
-## 🔑 Environment Variables
+##  Environment Variables
 
 | Variable | Location | Description |
 |---|---|---|
